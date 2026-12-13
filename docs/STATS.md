@@ -1,12 +1,12 @@
 # Catalog statistics
 
-Generated catalog size: **382 entries**.
+Generated catalog size: **383 entries**.
 
 ## Entity types
 
 | Type | Entries |
 |---|---:|
-| Organizations | 175 |
+| Organizations | 176 |
 | Researchers and leaders | 103 |
 | Media and education | 47 |
 | Scientific resources | 57 |
@@ -19,12 +19,13 @@ Generated catalog size: **382 entries**.
 | B | 99 |
 | Reference | 57 |
 | C | 2 |
+| D | 1 |
 
 ## Regions
 
 | Value | Entries |
 |---|---:|
-| North America | 160 |
+| North America | 161 |
 | Global | 65 |
 | Europe | 54 |
 | East Asia | 29 |
@@ -40,7 +41,7 @@ Generated catalog size: **382 entries**.
 
 | Value | Entries |
 |---|---:|
-| United States | 214 |
+| United States | 215 |
 | United Kingdom | 29 |
 | Multinational | 24 |
 | Canada | 17 |
@@ -87,18 +88,18 @@ Generated catalog size: **382 entries**.
 | llm | 55 |
 | nlp | 53 |
 | ai-for-science | 48 |
-| open-source | 47 |
+| open-source | 48 |
+| ai-safety | 36 |
 | multimodal | 35 |
-| ai-safety | 35 |
 | generative-ai | 31 |
-| ai-agents | 29 |
+| ai-agents | 30 |
 | reinforcement-learning | 29 |
 | education | 26 |
 | ai-policy | 20 |
 | healthcare | 19 |
 | autonomous-systems | 17 |
+| model-evaluation | 17 |
 | data | 16 |
-| model-evaluation | 16 |
 | research-papers | 16 |
 | computational-biology | 15 |
 | hardware | 14 |

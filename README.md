@@ -4,13 +4,13 @@
 
 A verified, structured, and browsable directory of leading AI organizations, researchers, scientific resources, media, and official social accounts from around the world.
 
-**382 entries:** 175 organizations · 103 people · 47 media sources · 57 scientific resources.
+**383 entries:** 176 organizations · 103 people · 47 media sources · 57 scientific resources.
 
-> Snapshot verified on 2026-10-04. This is a curated discovery directory, not a definitive ranking.
+> Snapshot verified on 2026-12-13. This is a curated discovery directory, not a definitive ranking.
 
 ## Explore the catalog
 
-- [Organizations — 175](#organizations)
+- [Organizations — 176](#organizations)
 - [Researchers and leaders — 103](#researchers-and-leaders)
 - [Media and education — 47](#media-and-education)
 - [Scientific resources — 57](#scientific-resources)
@@ -25,9 +25,9 @@ Each name opens the primary website. Additional links lead directly to official 
 
 ## Organizations
 
-Frontier labs, university centers, open-source communities, infrastructure providers, robotics teams, policy groups, and specialized AI companies. **175 entries.**
+Frontier labs, university centers, open-source communities, infrastructure providers, robotics teams, policy groups, and specialized AI companies. **176 entries.**
 
-### AI coding and agents (4)
+### AI coding and agents (5)
 
 - **[Anysphere (Cursor)](https://www.cursor.com/)** — Developer of the Cursor AI code editor and coding agents.  
   United States · Vertical AI Company · Tier A  
@@ -48,6 +48,11 @@ Frontier labs, university centers, open-source communities, infrastructure provi
   United States · Vertical AI Company · Tier B  
   [GitHub](https://github.com/replit) · [YouTube](https://www.youtube.com/@Replit) · [X](https://x.com/Replit) · [LinkedIn](https://www.linkedin.com/company/replit/) · [Hugging Face](https://huggingface.co/replit)  
   Topics: `coding` · `ai-agents` · `education`
+
+- **[Hermes Labs](https://hermes-labs.ai/)** — AI reliability engineering lab publishing research and open-source tools for checking agent evaluations and tool descriptions.\
+  United States · Vertical AI Company · Tier D\
+  [GitHub](https://github.com/hermes-labs-ai) · [X](https://x.com/hermeslabsai) · [LinkedIn](https://www.linkedin.com/company/hermeslabs/) · [Hugging Face](https://huggingface.co/hermes-labs-ai)\
+  Topics: `ai-agents` · `model-evaluation` · `open-source` · `ai-safety`
 
 ### AI for science and health (9)
 

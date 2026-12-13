@@ -2898,6 +2898,27 @@
     "entity_type": "organizations"
   },
   {
+    "id": "hermes-labs",
+    "name": "Hermes Labs",
+    "kind": "vertical-ai-company",
+    "category": "AI coding and agents",
+    "country": "United States",
+    "region": "North America",
+    "focus": "ai-agents;model-evaluation;open-source;ai-safety",
+    "tier": "D",
+    "website": "https://hermes-labs.ai/",
+    "github": "https://github.com/hermes-labs-ai",
+    "youtube": "",
+    "x": "https://x.com/hermeslabsai",
+    "linkedin": "https://www.linkedin.com/company/hermeslabs/",
+    "huggingface": "https://huggingface.co/hermes-labs-ai",
+    "status": "active",
+    "verified_at": "2026-12-13",
+    "verification_url": "https://hermes-labs.ai/research",
+    "description": "AI reliability engineering lab publishing research and open-source tools for checking agent evaluations and tool descriptions.",
+    "entity_type": "organizations"
+  },
+  {
     "id": "harvey",
     "name": "Harvey",
     "kind": "vertical-ai-company",
